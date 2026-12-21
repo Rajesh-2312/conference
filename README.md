@@ -2,11 +2,11 @@
 
 Official website for the **International Conference on Intelligent Computing, Secure Communications and Emerging Technologies (ICICSCET 2026)**.
 
-- **Date:** 19 December 2026
+- **Date:** 23 July 2027
 - **Mode:** Hybrid (on-site & online)
 - **Venue:** Malineni Lakshmaiah Women's Engineering College, Guntur, Andhra Pradesh, India
 - **In Association with:** UCSI University, Kuala Lumpur, Malaysia
-- **Paper submission deadline:** 19 November 2026
+- **Paper submission deadline:** 23 July 2027
 
 ## Tech stack
 

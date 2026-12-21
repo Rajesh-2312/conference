@@ -12,7 +12,7 @@ export default function Schedule() {
       <div className="container-x">
         <SectionHead
           eyebrow="Program Schedule"
-          title="Conference day — 26 April 2025"
+                  title="Conference day — 23 July 2027"
         />
 
         <Reveal className="mx-auto max-w-[640px]">

@@ -77,8 +77,8 @@
     sections.forEach(function (s) { spy.observe(s); });
   }
 
-  /* ---- Countdown to submission deadline (20 March 2025, end of day IST) ---- */
-  const deadline = new Date("2025-03-20T23:59:59+05:30").getTime();
+  /* ---- Countdown to submission deadline (23 July 2027, end of day IST) ---- */
+    const deadline = new Date("2027-07-23T23:59:59+05:30").getTime();
   const els = {
     days: document.getElementById("cd-days"),
     hours: document.getElementById("cd-hours"),
@@ -115,5 +115,5 @@
     setInterval(tick, 1000);
   }
 
-  /* ---- Year in footer (kept fixed to 2025 per event branding) ---- */
+  /* ---- Year in footer (kept fixed to 2027 per event branding) ---- */
 })();

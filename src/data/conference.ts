@@ -13,16 +13,16 @@ export const conference = {
   edition: "4th",
   fullName:
     "International Conference on Intelligent Computing, Secure Communications and Emerging Technologies",
-  date: "19 December 2026",
+    date: "23 July 2027",
   mode: "Hybrid",
   host: "Malineni Lakshmaiah Women's Engineering College (Autonomous)",
   location: "Guntur, Andhra Pradesh, India",
   technicalSponsor: "UCSI University, Kuala Lumpur, Malaysia",
   technicalPartner: "Lived Edutech Services",
   submissionEmail: "ICICSCET2026@malinenicolleges.ac.in",
-  submissionDeadline: "19 November 2026",
+  submissionDeadline: "23 July 2027",
   // ISO for the live countdown (end of day, IST)
-  submissionDeadlineISO: "2026-11-19T23:59:59+05:30",
+    submissionDeadlineISO: "2027-07-23T23:59:59+05:30",
   previousProceedings: "https://printorders.aip.org/proceedings/2794",
 } as const;
 
@@ -45,7 +45,7 @@ export const navLinks = [
 ];
 
 export const heroFacts = [
-  { icon: "calendar", title: "19 December 2026", sub: "Conference Day" },
+  { icon: "calendar", title: "23 July 2027", sub: "Conference Day" },
   { icon: "globe", title: "Hybrid Mode", sub: "On-site & Online" },
   { icon: "map-pin", title: "MLEW, Guntur", sub: "Andhra Pradesh, India" },
 ];
@@ -86,7 +86,7 @@ export const manuscriptRules = [
 
 export const importantDates = [
   {
-    date: "19 November 2026",
+    date: "23 July 2027",
     event: "Last date for submission of papers / articles",
     accent: false,
   },
@@ -96,7 +96,7 @@ export const importantDates = [
     accent: false,
   },
   {
-    date: "19 December 2026",
+    date: "24 July 2027",
     event: "Conference day — Hybrid presentations",
     accent: true,
   },
