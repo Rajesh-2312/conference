@@ -51,7 +51,7 @@ export default function Footer() {
       <div className="border-t border-line py-5">
         <div className="container-x flex flex-col items-center justify-between gap-1 sm:flex-row">
           <p className="text-[0.82rem] text-muted-2">
-                      © 2027 ICICSCET 2026 · {conference.host}.
+                      © 2027 ICICSCET 2027 · {conference.host}.
           </p>
           <p className="text-[0.82rem] text-muted-2">
             {conference.mode} · {conference.date}
