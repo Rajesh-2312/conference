@@ -30,6 +30,7 @@ export const conference = {
 export const logos = {
   seal: "/mlew-seal.png", // circular MLEW seal
   banner: "/mlew-banner.png", // horizontal college banner
+  newLogo: "/new-logo.jpeg", // new conference logo
 } as const;
 
 export const navLinks = [
